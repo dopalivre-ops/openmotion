@@ -1,0 +1,9 @@
+{
+  "version": 1, "width": 1280, "height": 720, "fps": 24,
+  "scenes": [
+    {"duration": 3, "title": "Learn by explaining", "body": "A simple method for checking your understanding.", "caption": "Learning begins with understanding.", "background": "#172C46"},
+    {"duration": 4, "title": "1. Choose a concept", "body": "Explain it in your own words, as if teaching a beginner.", "caption": "Explain a concept in your own words.", "background": "#12564B"},
+    {"duration": 4, "title": "2. Find the gaps", "body": "When you get stuck, return to your source and revise.", "caption": "Identify gaps and check your sources.", "background": "#553654"},
+    {"duration": 3, "title": "3. Try again", "body": "Make your explanation clearer without losing accuracy.", "caption": "Revise, simplify and repeat.", "background": "#172C46"}
+  ]
+}
